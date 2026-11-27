@@ -1,0 +1,7 @@
+[format]
+quote-style = "double"
+line-ending = "lf"
+
+[lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

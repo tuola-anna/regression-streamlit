@@ -38,7 +38,6 @@ with st.sidebar:
         options=["Secondary", "New building"],
         index=None,
         placeholder="Выберите...",
-        label_visibility="collapsed",
     )
 
     region = st.selectbox(
@@ -46,14 +45,11 @@ with st.sidebar:
         options=["Moscow region", "Moscow"],
         index=None,
         placeholder="Выберите...",
-        label_visibility="collapsed",
     )
 
-    # ── Метро: текстовый ввод с подсказкой (547 станций) ─────────────
     metro_station = st.text_input(
         "Метро",
         placeholder="Название станции",
-        label_visibility="collapsed",
     )
 
     minutes_to_metro = st.number_input(
@@ -62,7 +58,6 @@ with st.sidebar:
         max_value=120.0,
         value=10.0,
         step=1.0,
-        label_visibility="collapsed",
     )
 
     number_of_rooms = st.selectbox(
@@ -70,7 +65,6 @@ with st.sidebar:
         options=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12],
         index=None,
         placeholder="Выберите...",
-        label_visibility="collapsed",
     )
 
     area = st.number_input(
@@ -79,7 +73,6 @@ with st.sidebar:
         max_value=500.0,
         value=40.0,
         step=1.0,
-        label_visibility="collapsed",
     )
 
     living_area = st.number_input(
@@ -88,7 +81,6 @@ with st.sidebar:
         max_value=400.0,
         value=20.0,
         step=1.0,
-        label_visibility="collapsed",
     )
 
     kitchen_area = st.number_input(
@@ -97,7 +89,6 @@ with st.sidebar:
         max_value=50.0,
         value=10.0,
         step=1.0,
-        label_visibility="collapsed",
     )
 
     floor = st.number_input(
@@ -106,7 +97,6 @@ with st.sidebar:
         max_value=100,
         value=5,
         step=1,
-        label_visibility="collapsed",
     )
 
     number_of_floors = st.number_input(
@@ -115,7 +105,6 @@ with st.sidebar:
         max_value=100,
         value=10,
         step=1,
-        label_visibility="collapsed",
     )
 
     renovation = st.selectbox(
@@ -128,7 +117,6 @@ with st.sidebar:
         ],
         index=None,
         placeholder="Выберите...",
-        label_visibility="collapsed",
     )
 
 # ── Заголовок ────────────────────────────────────────────────────────
